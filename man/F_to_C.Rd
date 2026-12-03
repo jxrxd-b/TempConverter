@@ -6,11 +6,15 @@
 \usage{
 F_to_C(F_Temp)
 }
+\arguments{
+\item{F_Temp}{Temperature in Fahrenheit}
+}
+\value{
+The temperature in Celsius
+}
 \description{
 Turn Fahrenheit temperature into Celsius
-@param F_Temp Temperature in Fahrenheit
-@return The temperature in Celsius
-@examples
+}
+\examples{
 F_to_C(68)
-@export
 }
