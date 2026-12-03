@@ -1,11 +1,11 @@
 #' Fahrenheit conversion
 #'
 #' Turn Fahrenheit temperature into Celsius
-#'  @param F_Temp Temperature in Fahrenheit
-#'  @return The temperature in Celsius
-#'  @examples
-#'  F_to_C(68)
-#'  @export
+#' @param F_Temp Temperature in Fahrenheit
+#' @return The temperature in Celsius
+#' @examples
+#' F_to_C(68)
+#' @export
 F_to_C <- function(F_Temp) {
   C_temp <- (F_Temp-32) * 5/9;
   return(C_temp);
