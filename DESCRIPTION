@@ -1,0 +1,14 @@
+Package: TempConverter
+Title: Tmperature Converter
+Version: 0.0.0.9000
+Authors@R: 
+    person("First", "Last", , "first.last@example.com", role = c("aut", "cre"))
+Description: This package takes numeric temperature valeus and converts them into another scale of temperature (Celsius to Fahrenheit and vice versa). Temperature objects also exist and can be created to hold the temperature reading and scale it exists in.
+License: MIT + file LICENSE
+Config/roxygen2/version: 8.1.1
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Depends: 
+    R (>= 3.5)
+LazyData: true
+Imports: methods
