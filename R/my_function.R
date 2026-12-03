@@ -15,7 +15,7 @@ F_to_C <- function(F_Temp) {
 #'
 #' Turn Celsius temperature into Fahrenheit
 #' @param C_temp Temperature in Celsius
-#' @return The temperature in Fahrenhei
+#' @return The temperature in Fahrenheit
 #' @examples
 #' C_to_F(17)
 #' @export
